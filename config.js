@@ -1,0 +1,1 @@
+window.MORNING_API='';
